@@ -1,0 +1,13 @@
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.csproj.AssemblyReference.cache
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.GeneratedMSBuildEditorConfig.editorconfig
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.AssemblyInfoInputs.cache
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.AssemblyInfo.cs
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.csproj.CoreCompileInputs.cache
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.sourcelink.json
+N:\repos\Monod\src\Input\bin\Debug\net10.0\Input.deps.json
+N:\repos\Monod\src\Input\bin\Debug\net10.0\Input.dll
+N:\repos\Monod\src\Input\bin\Debug\net10.0\Shared.dll
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.csproj.Up2Date
+N:\repos\Monod\src\Input\obj\Debug\net10.0\Input.dll
+N:\repos\Monod\src\Input\obj\Debug\net10.0\refint\Input.dll
+N:\repos\Monod\src\Input\obj\Debug\net10.0\ref\Input.dll
